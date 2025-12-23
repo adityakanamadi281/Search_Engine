@@ -1,0 +1,33 @@
+[
+  {
+    "id": "fastapi",
+    "title": "FastAPI Overview",
+    "content": "FastAPI is a modern, fast web framework for building APIs with Python. It uses type hints for validation, generates automatic documentation, and runs on top of Starlette and Pydantic. Developers like it for its great performance and clear developer experience.",
+    "source": "https://fastapi.tiangolo.com/"
+  },
+  {
+    "id": "uvicorn",
+    "title": "Uvicorn Server",
+    "content": "Uvicorn is a lightning-fast ASGI server implementation that is commonly used to serve FastAPI applications. It is built on uvloop and httptools for speed and is easy to run in both development and production.",
+    "source": "https://www.uvicorn.org/"
+  },
+  {
+    "id": "bm25",
+    "title": "BM25 Ranking",
+    "content": "BM25 is a ranking function used by search engines to estimate the relevance of documents to a given query. It improves TF-IDF by considering document length normalization and term saturation. The Rank-BM25 Python package provides a simple interface for BM25 scoring.",
+    "source": "https://en.wikipedia.org/wiki/Okapi_BM25"
+  },
+  {
+    "id": "pydantic",
+    "title": "Pydantic Validation",
+    "content": "Pydantic uses Python type hints to provide data validation and settings management. FastAPI relies on Pydantic models to validate incoming requests and to generate automatic OpenAPI schemas.",
+    "source": "https://docs.pydantic.dev/"
+  },
+  {
+    "id": "search_api",
+    "title": "Building a Search API",
+    "content": "A minimal search API loads documents, tokenizes them, builds an index, and exposes an endpoint that ranks documents for incoming queries. Using BM25 with FastAPI offers a concise yet performant baseline.",
+    "source": "https://example.com/search-api"
+  }
+]
+
